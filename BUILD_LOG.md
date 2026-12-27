@@ -1,0 +1,490 @@
+# Build log
+
+Every change that went into Asweare's main branch from 5 October 2026 to 25 December 2026, newest first. It's made from the real commits in the private repo, so the short codes on the right match them.
+
+I left out 30 of 478 changes: security fixes and scans, setup for my own coding tools, and anything about accounts or keys. Merge commits aren't listed. The area tags come from which folders each change touched.
+
+## Week of 21 December
+
+- Dec 25 · **App, Design** · Proud of You is sparkles, and a Pulse lands where it is tapped (1.0.1) `46b1da2`
+- Dec 25 · **App** · Back on the way in ends on the margin `037ea1b`
+- Dec 24 · **App, Design** · Everything lines up: one margin, whole-width buttons, one shape per role `54f9754`
+- Dec 24 · **App, API** · V thinks before it answers, and its own words are heard `3fea068`
+- Dec 24 · **Notes** · Record the phone check and its fixes `f21d9e2`
+- Dec 24 · **App, Database** · The last line stands alone, and what V did fits its box `6f30288`
+- Dec 24 · **App, Tooling** · Every kind of day goes by, and then it is our name `938f044`
+- Dec 24 · **App, Design** · V's bubble is one shape, and Edit profile holds still `9efff3b`
+- Dec 24 · **App, Design** · No save is left hanging, and no message stays for good `4c46d62`
+- Dec 24 · **API** · V knows its own name, and the app it lives in `33c27f0`
+- Dec 24 · **App, Design** · V says something useful, times roll on wheels, and Post is for sharing `0dabbe4`
+- Dec 24 · **API** · Let V take two things at once: Gemini refuses a forced call with limits `3334e5f`
+- Dec 24 · **Website** · Say it plainly on the website, and let the six tiles show themselves `dc38a84`
+- Dec 24 · **Website, App** · Open the app on friends making plans, not on a clock `e44c930`
+- Dec 24 · **Website, Tooling** · A feed that never repeats, and a website that fits a phone `3405e39`
+- Dec 24 · **Website** · Never let a late frame freeze a scroll scene on the website `a2d84c3`
+- Dec 24 · **App, Website** · Story posters, a proper About page, and finished notices before going live `66ed7a4`
+- Dec 23 · **App, Design** · A whole tab bar, a day that folds itself, and simpler forms `bc76c8e`
+- Dec 23 · **App** · The next task leads the Planner, and the page holds still `e441cd1`
+- Dec 23 · **App, Design** · A simpler Planner, errors that say what failed, and plain words `86e5073`
+- Dec 23 · **AWS** · Let the host start in a third zone `5c28999`
+- Dec 23 · **App** · Drop a cast the analyzer flags in the photo test `1816443`
+- Dec 23 · **App** · Review fixes: the waiting photo, and stacks tapped with the app closed `4591d70`
+- Dec 23 · **App, AWS** · Setup never waits for your photo, and opens on a whole form `84b157f`
+- Dec 23 · **App, Android** · Notifications in stacks, invites by text, and a privacy page that adds up `bfea68f`
+- Dec 23 · **App** · Release gate: fix a mobile test that raced with itself `8d8cac4`
+- Dec 23 · **AWS, Workers** · Run everything on one small server: ECS on EC2 behind Caddy `17990d1`
+- Dec 23 · **Website, Tooling** · Finish the film: the phone cut and the ending, in the new light `82f7c51`
+- Dec 23 · **Website, Tooling** · Rebuild the home page around a film of our own name `5b40f09`
+- Dec 23 · **Website** · Finish the website's footer pages: privacy, terms, deletion, help, contact, download `3537d55`
+- Dec 22 · **Website, Database** · Rebuild the admin console around the app's own figures `571e90e`
+- Dec 22 · **Notes** · Record the films and small pages in the change journal `76098b8`
+- Dec 22 · **App** · Polish the small pages: V's memory, ways to sign in, chapters and more `b8da6f7`
+- Dec 22 · **App** · Lay a Challenge's days out as a calendar and start one on its own card `a859847`
+- Dec 22 · **App** · Rebuild reporting, and never offer it on your own Post `dc02094`
+- Dec 22 · **App, Design** · Drop the dark halo, flatten choices and pick the theme by its look `24094c7`
+- Dec 22 · **Design** · Draw our own icons and use them everywhere `f4fd791`
+- Dec 22 · **App, Design** · Redo the opening, the story film and Share asweare, and show each page round once `ca08fdf`
+- Dec 22 · **Notes** · Record the final polish pass in the change journal `1a34712`
+- Dec 22 · **App, Android** · Open on the W, and redraw sharing, inviting, the draft, the bell and Profile `26ca028`
+- Dec 22 · **App** · Tidy the Planner: one clock, plain search rows, room around the day `4dc51c3`
+- Dec 22 · **App** · Renew a photo's lease on return when it ran out while covered `f0787ed`
+- Dec 22 · **App** · Read Discover again once the connection is back `9a53de4`
+- Dec 22 · **Database** · Test task paging against a month, now that a day comes back whole `ed0343b`
+- Dec 22 · **Database** · Let the hosted migrator replace Task Undo `5aebb2c`
+- Dec 22 · **App** · Let a finger level with the Pulse button reach all four Pulses `e6bb6b0`
+- Dec 22 · **App, Design** · Fan the rest of someone's day from the foot of their photo `c002661`
+- Dec 22 · **App** · Say every outcome in the island instead of writing it into the page `f6eb2f7`
+- Dec 22 · **Design, App** · Open the island as smoked glass from the full stop of any page `1f47f9e`
+- Dec 22 · **App, Design** · Make Dark and Light one clean colour each `5df0351`
+- Dec 22 · **Notes** · Record pilot pass 4 in the change journal `ba4f4e5`
+- Dec 22 · **App, Design** · Keep controls flat at rest and make them glass only in motion `4382281`
+- Dec 22 · **App, Design** · Open the camera by holding the plus `8446286`
+- Dec 22 · **App** · Post everything from one composer, with Planner cards attached like photos `57b8028`
+- Dec 22 · **App** · Name the Profile page, call its menu Yours and keep one list of your Posts `e7723a6`
+- Dec 22 · **App, Design** · Make the top of People one Today row that can be held `7e84072`
+- Dec 22 · **App** · Distinguish saved pages from airplane mode and keep Undo within valid windows `64eb92d`
+- Dec 22 · **App** · Group Anytime, calendar and Today in one folding glass capsule `588a77e`
+- Dec 22 · **App, Design** · Use glass menus and controls and share one Post menu across screens `7e434c1`
+- Dec 22 · **App, Design** · Show AI availability and the Settings switch in the island `4423c16`
+- Dec 22 · **App, Design** · Move feedback, Undo, saved copies and loading to the island `86e2205`
+- Dec 21 · **Notes** · Record the pilot merge Build Control journal `4a8f311`
+- Dec 21 · **Notes** · Record the Phase 6 to 8 Build Control journal `bc2e6e9`
+- Dec 21 · **App, Design** · Messages, Notifications, Profile, Settings and signature craft passes `13d58d1`
+- Dec 21 · **App** · Give tappable text and actions 48 dp hit targets and clean up screen reader labels `1fed139`
+- Dec 21 · **App, Design** · Remove Pulse counts and ruled paper, fix empty Profile name, and answer in place `f9802e7`
+- Dec 21 · **App, Design** · End every page title in the orange full stop and make controls capsules `cbeb304`
+- Dec 21 · **App, Android** · Rewrite engineering copy, capitalize Asweare, and unify Follow and Tether labels `f461a98`
+- Dec 21 · **App** · Polish navigation, labels and forms and fix issues found on Android `d376fd1`
+- Dec 21 · **App, Design** · Finish weekly review, reminders, saved posts and pickers and respect AI settings `a5c5a59`
+- Dec 21 · **App** · Close pilot entry points and redirect hidden pages after account setup `ab93710`
+- Dec 21 · **App, Design** · Keep focus and composer clear of titles, recover time zones and open your own profile `135db73`
+- Dec 21 · **Notes** · Record the polish decisions and the Build Control journal `9b09fc8`
+- Dec 21 · **App** · Add to my plan follows the checking flow for a lost answer `ea26219`
+- Dec 21 · **Design** · Island: grow and shrink as one shape, glass crossfades with the dot `2d3bcf4`
+- Dec 21 · **Design** · Plus: the composer grows out of the plus as a circle first `0b032f1`
+- Dec 21 · **App** · Pulse: a pill of glass follows a held finger across the four `e300b08`
+- Dec 21 · **Design, App** · Glass track: land as glass, fit the week's capsule, follow an outside finger `d30622e`
+- Dec 21 · **App** · People: the day scrub says what is under the thumb `90b7c36`
+- Dec 21 · **App** · People: the day pile as big prints almost all past the edge `2c4174b`
+- Dec 21 · **Notes** · Record the owner decisions and the Build Control journal `2737b95`
+- Dec 21 · **App** · Add to plan: say it is checking when an add lost its answer `0ff284f`
+- Dec 21 · **App** · Discover: Trends out of the pilot, search that keeps its place, Hide in place `2c6b26b`
+- Dec 21 · **App** · People: the day pile at the screen edge, a stage of prints, glass scrub `f8e5745`
+- Dec 21 · **App** · Saved: one saved state across People, Discover, Saved and the Post `c47e5b7`
+- Dec 21 · **App** · Posts: glass Pulse tray and menus, a 1:1 swipe ring, an edge aside `77a0380`
+- Dec 21 · **App** · Planner tests for the core and depth passes `64d08ff`
+- Dec 21 · **App** · Planner: row swipes, day turns, header, sheets and task pages `1418af5`
+- Dec 21 · **App** · Planner state: focus handoff to the island, week reads `54ccbf5`
+- Dec 21 · **App** · Composer: a share threshold and a posted marker on close `a12ab24`
+- Dec 21 · **App** · V: voice, bubble and director for the Planner passes `45e0b2a`
+- Dec 21 · **App** · Assistant: week coverage, one-shot Show me, receipts with task ids `b067cf0`
+- Dec 21 · **Design** · Sheets grow from the plus even when slow to build; photo Close in glass `5bc8730`
+- Dec 21 · **Design** · Glass track: a week thumb over the page, a firmer tab lens that always lands `0d66777`
+- Dec 21 · **Design** · Design system: island word replacement, a turn spring, completion moment `6ed8a0a`
+- Dec 21 · **App** · Shell: a glass tab bar you can carry, one keyboard, one focus owner `65cd103`
+- Dec 21 · **Design, App** · Liquid glass: six floating controls, the island and the bell peek `a570472`
+- Dec 21 · **Design, App** · Design system: physics springs, exact Back and shared bottom clearance `be45bc1`
+- Dec 21 · **App** · Fix the crash opening Ways to sign in `b778e34`
+- Dec 21 · **App** · App: recover uncertain saves without losing what people wrote `c3257a3`
+- Dec 21 · **App, Android** · Messages and Notifications: server-counted unread, quoted drafts, safe replies `39b9b54`
+- Dec 21 · **App** · Planner: whole-week reads and honest Undo refusals `62e6d37`
+- Dec 21 · **App** · App: domain boundaries for Circles and timezone, isolated route-test stores `230282b`
+- Dec 21 · **API, Database** · API: truthful task, inbox and Circle identity contracts `0594f08`
+- Dec 21 · **Design** · Record the owner's December 20 product and design decisions `b3575ab`
+
+## Week of 14 December
+
+- Dec 19 · **App, Design** · UI rescue pass: island, Create everywhere, posting, bell, notifications `cd49bcc`
+- Dec 19 · **App, Design** · Redesign polish pass: bugs found across the six phases `c91fd6a`
+- Dec 19 · **App, Design** · Redesign phase 6: Planner, V and the finish `a6f7fc2`
+- Dec 19 · **App, Design** · Redesign phase 5: making things `35aa086`
+- Dec 19 · **App, Design** · Redesign phase 4: Posts and the feed `d933577`
+- Dec 19 · **App, Design** · Redesign phase 3, part 2: waiting, empty, failed, refresh and icons `3bf1d71`
+- Dec 19 · **App, Design** · Redesign phase 3, part 1: buttons, controls, sheets and the menu `c3e9df7`
+- Dec 19 · **App, Design** · Redesign phase 2: the frame and first run `c062810`
+- Dec 19 · **Design** · Drop golden failure images committed by mistake `b1502e3`
+- Dec 19 · **Design, App** · Redesign phase 1, the dot and the island `f770d74`
+- Dec 18 · **Tooling** · Allow the one https invite link the app claims `d8e6dfb`
+- Dec 18 · **Database** · Open public Challenges as checked and expect no untold day length `99d4233`
+- Dec 18 · **Notes** · Use site URLs and plain file links in the drafts `baeae18`
+- Dec 18 · **Notes** · Record the stories, day pile and answer-in-place pass `19553c1`
+- Dec 18 · **App** · Follow the Post note on added tasks and the picked review time `6d88ebb`
+- Dec 18 · **App** · Format five files to the project width `03f4c1c`
+- Dec 18 · **App** · Today as stories and the day pile `c0a5d50`
+- Dec 18 · **App, Design** · Answer where you are, first steps and picked times `50608c7`
+- Dec 17 · **Notes** · Record the invite, audience and photo darkroom decisions `09aba5d`
+- Dec 17 · **App** · A quiet darkroom between picking a photo and keeping it `ac7f01f`
+- Dec 17 · **App** · No late "say hi" pop-in or blank on Back in Messages `afc335c`
+- Dec 17 · **App** · Profile's Posts tab refreshes after own changes `314d370`
+- Dec 17 · **App** · Notifications load together and keep their list on Back `015073c`
+- Dec 17 · **App** · Real photos on the Discover preview `c0a4288`
+- Dec 17 · **App, Website** · Https invite links that open in the app `a83ad9e`
+- Dec 17 · **App** · A fresh Moment starts at Everyone `8d88be4`
+- Dec 17 · **Notes** · Record the day-length, looking-back and Tiny Win Card decisions `86c80a5`
+- Dec 17 · **App** · Done in view, a clean Weekly Review, Tiny Win Cards from tasks `0b1bd7a`
+- Dec 17 · **API, Database** · No four-hour day; Weekly Review reads the last 7 days `f90581d`
+- Dec 17 · **API** · The newest Monthly Recap opens up into what the month held `4663f4c`
+- Dec 17 · **Notes** · Record the chat-control decisions for the day `589661b`
+- Dec 17 · **App** · What V does lands visibly on Today, and starts work from chat `5899cb9`
+- Dec 17 · **Android, App** · Pause and Resume on the lock-screen focus timer `6042480`
+- Dec 17 · **API, Database** · V reopens, starts and deletes Tasks, and asks before guessing `2acad55`
+- Dec 17 · **Database** · Ledger kinds for V starting and deleting a Task `4c4ef9a`
+- Dec 17 · **Notes** · Add privacy, terms and deletion drafts `3c656f9`
+- Dec 17 · **Notes** · Record the Circles and Challenges decisions `852c313`
+- Dec 17 · **Tooling** · Circle Challenges instead of Communities `476be09`
+- Dec 17 · **App, Design** · Circles with faces, Challenges together, a calmer Planner `7d10114`
+- Dec 17 · **Website** · Drop Community creation from the admin tab `6dd3a34`
+- Dec 17 · **API** · Log past activity, close Communities, Challenges together `fc38edd`
+- Dec 17 · **Database** · Close friends for everyone and Challenges done together `9ab2b94`
+- Dec 17 · **Notes** · Record the Pass E product decisions `9688874`
+- Dec 17 · **AWS** · Sign in through auth.asweare.app and retire the wish counter `fd33d34`
+- Dec 17 · **Website** · Ask for a spot and wish with an email `d839a8d`
+- Dec 17 · **App, Android** · Early-access form, what's next on the widget, one-step photo `cd49471`
+- Dec 17 · **API, Workers** · Let everyday rudeness through and keep the serious bars `f6d3151`
+- Dec 15 · **Website** · Send a wish without the body hash header `0c245b9`
+- Dec 15 · **AWS** · Add the wish counter after the download origin `8eb09be`
+- Dec 15 · **Website** · Tell the home page story around bots and noise `33e4eae`
+- Dec 15 · **AWS** · Add the website wish counter `6608176`
+- Dec 15 · **Website** · Review fixes for the home and public pages `3314363`
+- Dec 15 · **Website, AWS** · Website home page for www.asweare.app `daf17ef`
+- Dec 14 · **AWS** · Stop a migration run that has lost its lock `15f4cff`
+- Dec 14 · **AWS, Website** · First AWS deploy fixes, support contact live `0a582bf`
+
+## Week of 7 December
+
+- Dec 13 · **Android** · Ship arm64 libraries only in release builds `061fe99`
+- Dec 13 · **Notes** · Record the intro and story film change `ff12fd2`
+- Dec 13 · **App** · Door lays out side by side on a phone held sideways `67fcbc7`
+- Dec 13 · **App** · Smooth, tasteful door and film `89819a6`
+- Dec 13 · **App** · Door plays itself with big prints and one V; film keeps to the soul `91ed069`
+- Dec 13 · **App, Android** · Calmer door, a film that goes all out, and V everywhere `76efdbe`
+- Dec 12 · **App** · Retell the story film as one ordinary day on prints `1d3a621`
+- Dec 12 · **App, Design** · Redesign the door's intro as prints on a thread `8724ba6`
+- Dec 12 · **App, Website** · Upload nothing on start or resume while matching is put off `297486e`
+- Dec 12 · **App, AWS** · Add pilot legal pages and record launch decisions `78a1e5a`
+- Dec 12 · **AWS, Database** · Run account erasure when hosted and keep schedules on `f481557`
+- Dec 12 · **Database, AWS** · Run completion Undo and erasure as a narrow guard `6dac46e`
+- Dec 12 · **AWS** · Reject numeric provider hosts the API cannot parse `568f84c`
+- Dec 12 · **AWS** · Reject provider URL ports outside 1-65535 `7b2fd08`
+- Dec 12 · **Database** · Read-tools expectations hold on weekends `96aca9e`
+- Dec 12 · **Notes** · Record first-month launch decisions and passes `28350cd`
+- Dec 12 · **App, Android** · Owner release signing and launch sign-in methods `e02e5de`
+- Dec 12 · **Website, Tooling** · Download, terms, support and account deletion pages `bd5e463`
+- Dec 9 · **App** · Tap the capacity bead control directly `b072376`
+- Dec 9 · **App** · Reopen touch actions after editing a letter `1c4c3bb`
+- Dec 9 · **App, Database** · Honor write retry deadlines and update Android journeys `d1a39f5`
+- Dec 9 · **Notes** · Hide generated local artifacts `ede7021`
+- Dec 9 · **App** · Polish large-text layouts and restore Messages layering `71de59b`
+- Dec 9 · **App** · Add a paginated public post stream `a0e770c`
+- Dec 9 · **App** · Preview and share day cards through Composer `8b3f8ec`
+- Dec 9 · **Android, App** · Refresh the Planner widget and add a task shortcut `a442fc4`
+- Dec 9 · **App** · Each filter line keeps its chips at their own widths, so none splits its word `b8e0ed7`
+- Dec 9 · **App** · A widget tap waits only for its own last open, not the settings page's refresh `f9e53eb`
+- Dec 9 · **Android** · TalkBack reads Today is clear. Open Today, without a doubled full stop `88a8cf2`
+- Dec 9 · **App** · Saved-draft checks follow the quiet receipt's wording `c93eec2`
+- Dec 9 · **App** · Key screens at 200% text on a 360 dp phone, Light and Dark, fail on overflow or a cut word `9e16a7b`
+- Dec 9 · **App** · A message's trailing line break no longer leaves an empty line in its bubble `57e62b8`
+- Dec 9 · **App** · A confirmed draft shows one quiet receipt line, not raw task records `2249b28`
+- Dec 9 · **App** · New task and Fold today share one line, wrapping only when they can't fit `e5960e3`
+- Dec 9 · **App** · At large text a conversation's name keeps its line and the time goes under the preview `73365a6`
+- Dec 9 · **App** · Copy(messages): the search hint says Search people, whole at any text size `f939caa`
+- Dec 9 · **App** · Filters split into even lines beside the tools; answers wrap whole; the time sits under the words at large text `8c062ee`
+- Dec 9 · **App, Design** · Tile labels wrap whole; the Only you grid goes to one column when a word won't fit `f86909b`
+- Dec 9 · **Design** · A row's value moves under its title at large text or when a word would split `8e482ce`
+- Dec 9 · **Notes** · Record the motion fix pass `5020c8e`
+- Dec 9 · **App** · The fold tip finder follows the owner's wording `01dee76`
+- Dec 9 · **App** · Format the week strip's cacheExtent lines `95ffe6f`
+- Dec 9 · **App** · The week card bakes on light paper; who sees it sits beside the card `a4eadf5`
+- Dec 9 · **Android, App** · Set up on the widget, Turn on the widget on its page, a larger V at 2x2 `0789692`
+- Dec 9 · **App** · A discarded draft's words rise as ember dust before the page closes `f9c12fe`
+- Dec 9 · **Design** · Ember dust takes the element's place in the same frame and skips its fill `314b2f2`
+- Dec 9 · **App** · V comes up onto the finger as the hold registers and never wanders off mid-hold `7b5235b`
+- Dec 9 · **App, Design** · Segment choices wrap onto even rows instead of cutting a word `fa2c7a0`
+- Dec 9 · **App** · The quiet Today keeps to its word at 200% `1cef57a`
+- Dec 9 · **App** · Copy(planner): the fold tip in the owner's words `985a424`
+- Dec 9 · **App** · Every drag riffles to the day under the finger; Anytime, calendar and Today sit together `25e808b`
+- Dec 9 · **App** · Same-named Circles say who is in them; a soft Open Planner `cec5002`
+- Dec 9 · **App, Design** · The audience on its own row under the name, in draft and Preview `3fe6b85`
+- Dec 9 · **App** · One search, a shorter lead photo `acdc074`
+- Dec 9 · **App** · The swipe tray shows only once its action fits; tip names the hold `4c502fc`
+- Dec 9 · **App** · An added task lifts off the Post and drops into the Planner tab `9ce20a6`
+- Dec 9 · **App, Design** · A clean postmark by the byline; the impression settles into it `2dc1299`
+- Dec 9 · **App** · Pulse · Reply · ⋯, Add to plan in ⋯, honest swipes `416db14`
+- Dec 9 · **Design, App** · People's words in IBM Plex Serif, captions at 17/1.5 `9de992b`
+- Dec 9 · **Notes** · The offline saved copy and calm Add to plan (owner, 2026-12-09) `24bb207`
+- Dec 9 · **App** · Copy: errors in one short, plain, human tone `d65bbc5`
+- Dec 9 · **App** · An unconfirmed Add to plan settles calmly in the sheet `287726f`
+- Dec 9 · **App** · Open from the saved copy, refresh in place, one small banner `f604ae8`
+- Dec 9 · **App** · An encrypted, account-bound saved copy on the phone `67cf4a1`
+- Dec 9 · **Notes** · Record the motion and week share pass `e064538`
+- Dec 8 · **App** · Preview week share, with Card + caption or Caption only `e3a64ea`
+- Dec 8 · **Android, App** · A compact Planner widget that shows up in the picker `686b8c5`
+- Dec 8 · **App** · Not this one and Not now let go as ember dust `cccf9f7`
+- Dec 8 · **Design** · Ember dust stays inside the element and draws in one atlas call `564a9a2`
+- Dec 8 · **Design, App** · The photo develops on one smooth curve and stops on failure `863a0a5`
+- Dec 8 · **App** · Fetch your new Post through the root post repository `d3e4764`
+- Dec 8 · **App** · The caught-up end says "You're caught up." with Open Planner `6965fe7`
+- Dec 8 · **App** · The views row is only views; what is new sits on the print `3e28218`
+- Dec 8 · **App** · Swipe left on a Post for the Add to plan preview, taught once `bed828a`
+- Dec 8 · **App** · The Add to plan preview, with Undo where you are `851940b`
+- Dec 8 · **App** · One action row per Post: Pulse, Reply, Add to plan, more `6dca01e`
+- Dec 8 · **App** · A cancelled swipe never replies `8f436c5`
+- Dec 8 · **App, Design** · A closed DM row shows nothing behind it; mute stays in step `b7160ac`
+- Dec 8 · **Design, App** · A clean postmark beside the byline; the full impression only as it lands `3ee8fc7`
+- Dec 8 · **App** · Your new public Post leads your own Discover for a while `35c289d`
+- Dec 8 · **App, Design** · Pick V up onto the fingertip, with outlined targets `73f245f`
+- Dec 8 · **App** · Auto-fold finished days under Accessibility `7a91802`
+- Dec 8 · **App, Design** · The Done card closes from its corner or a swipe `b915966`
+- Dec 8 · **App, Design** · Teach Fold today once and never let a fold get stuck `7b5b145`
+- Dec 8 · **App** · Riffle lands on the day under the finger `feb678c`
+- Dec 8 · **Notes** · Record the signature motion decisions `75306b8`
+- Dec 8 · **App** · Clothesline Today strip, sealed letters, faces meet in the W `8075c74`
+- Dec 8 · **App** · The weekly review opens as a private film `dfd06c9`
+- Dec 8 · **App** · The photo develops and every stamp is a postmark `7f6909b`
+- Dec 8 · **App, Android** · Carry V, shake it, and show it on the home-screen widget `50ad2c8`
+- Dec 8 · **App** · Fold the day, flipbook week, let go and Pulses arriving `ed9209c`
+- Dec 8 · **App** · The period runs between tabs and pull to refresh draws the W `5ca3bfc`
+- Dec 8 · **App, Tooling** · One sound logo for every cue `86935a5`
+- Dec 8 · **Design** · Period flight, pull-to-draw W, postmarks and easter eggs `c68e102`
+- Dec 8 · **Design** · Motion foundations, paper light and spring sheets `3c8f392`
+
+## Week of 30 November
+
+- Dec 3 · **AWS** · Confirm no expired bug report remains with a direct count `41679ab`
+- Dec 3 · **AWS, API** · Repeat the bug report sweep until it expires nothing `d517a5d`
+- Dec 3 · **Database, API** · Print moderation sweep counts and catch partial backup policies `e68026b`
+- Dec 2 · **Database** · Align Feed counts test and make planner asks clock-safe `e05fcfa`
+- Dec 2 · **App, Design** · Clean brand pass across Profile, forms and Saved `d189971`
+- Dec 2 · **API, Tooling** · Remove Lambda SDK fallback `0f03390`
+- Dec 2 · **Tooling, API** · Patch runtime and workspace dependencies `fffb3af`
+- Dec 2 · **API** · Require full GCM tags and sign CloudFront URLs with SHA-256 `a5a95e4`
+- Dec 2 · **Tooling** · Pin GitHub Actions to release commits `3f042fa`
+- Dec 2 · **App, Database** · Restore Flutter and backup checks `a30d523`
+- Dec 2 · **App, Design** · One-pass formatting sweep across tabs, Settings, chat and Planner `6980182`
+- Dec 1 · **App, Design** · Tab names in the top bar, Pulse from the four, calmer pages `db4127f`
+- Dec 1 · **App, Tooling** · Notifications, Tether requests, Planner and V polish `fa220d6`
+- Nov 30 · **Notes** · Records for the FINISH-1 to FINISH-3 passes `13bf65e`
+- Nov 30 · **App, Database** · Report a person, a mute that holds earlier notices, real faces `eea9402`
+- Nov 30 · **App** · Real faces, Feed paging past the pill, composer preview `e5c6fda`
+- Nov 30 · **Database, API** · Photo ids, bounded Feed faces, Community faces you know `e2e4c27`
+- Nov 30 · **App, API** · Check-in answers, chosen reminders, Done and honest V replies `a2c130e`
+- Nov 30 · **Notes** · 2026-11-30 product decisions, safety wording and finishing prompts `7c62e33`
+- Nov 30 · **App, Database** · Letters on a thread, Requests, notice faces, Profile and Settings rebuild `9c70522`
+
+## Week of 23 November
+
+- Nov 29 · **App, Database** · Chapters as storylines, one-tap Did it, Did it too replies `dbe8e1e`
+- Nov 29 · **App, Database** · One structure - views of People, editorial Discover, one search, rebuilt pages `fe21470`
+- Nov 29 · **App, API** · The feed loop - faces, replies, echo, since you were here, ending `472f74d`
+- Nov 29 · **App** · No blank frame when the sharp rendition replaces the placeholder `0555bf3`
+- Nov 29 · **App** · Finish pass 1 review items and the peek's shared communities `8f9ec79`
+- Nov 29 · **App, Database** · Instant People/Discover foundations, token-bucket admission `07a6fd2`
+- Nov 28 · **Tooling** · Add local People and Discover seed `9b7e479`
+- Nov 28 · **Website, Tooling** · Product decisions, rules and PILOT-23 records `bb16803`
+- Nov 28 · **App** · Planner round 2 - focus, smart moments, reminders `a9afdb1`
+- Nov 28 · **Design, Android** · Focus notice, 10 s Undo toast, tabular button `f157c27`
+- Nov 28 · **API** · Remind-as-Task, late adds, reopen and Reminders list `7978a53`
+- Nov 28 · **Database, App** · Retire XP, repeating Tasks that ring at their time `d6b38fe`
+- Nov 27 · **Notes** · Build Control records for PILOT-22 `d0fe4ec`
+- Nov 27 · **Tooling** · Day-clock new kinds and --quiet-days `bd03a0b`
+- Nov 27 · **App, Android** · Fit offer, check-in labels and Open list in the app `be14504`
+- Nov 27 · **API** · Day slots, quiet invites and first-week series in the API `234200d`
+- Nov 27 · **Database** · Proactive gaps migration and check-in database tests `f0d5eb9`
+- Nov 26 · **App** · Add to my plan on almost every Post `dad98fd`
+- Nov 26 · **Database, API** · Adoption notices for added and did-it `be1ae0c`
+- Nov 26 · **Notes** · Rule 1 exception and Add to my plan decision `e21f823`
+- Nov 26 · **App, API** · Completion cards, one-tap Pulses, planner bridge and Feed finish `f1a88b7`
+- Nov 25 · **App, API** · Discover order, interests, invite accept and empty Feed preview `772da9d`
+- Nov 25 · **App, API** · Completion moment, sounds and share offers with a server ledger `8461694`
+- Nov 25 · **App, Android** · Keep sessions and drafts through network loss `f539fd5`
+- Nov 25 · **Notes** · Record Natural V handoffs `483d90c`
+- Nov 25 · **Tooling** · Record V cases for review `14cd70e`
+- Nov 25 · **App** · Keep V dictation in the draft `a3872a2`
+- Nov 25 · **API, Database** · Improve Natural V routing and replies `2b57a5c`
+- Nov 25 · **Notes** · Record BUILD-4 and BUILD-7 decisions and handoffs `9fc6e2f`
+- Nov 25 · **API, Database** · Add day planning, one turn at a time per person and a load harness `fedede2`
+- Nov 25 · **Tooling** · Add repeatable severity-scored acceptance runs `f21e98f`
+- Nov 25 · **Tooling** · Record BUILD-2, 3, 5 and 6 decisions and handoffs `e86fb69`
+- Nov 25 · **App, Android** · Add repeat controls, focus, gentle day and check-in offers `28c24da`
+- Nov 25 · **API, Database** · Add recurrence, lasting memory, smart check-ins and planner asks `e4f8404`
+- Nov 25 · **Database** · Add repeating reminders, memory records and smart check-ins `6f5cc3f`
+- Nov 25 · **Notes** · Record V decisions and handoff `0a98922`
+- Nov 25 · **Tooling** · Add pilot acceptance corpus `043bce1`
+- Nov 25 · **App** · Add voice capture and editable lists `4ab6d19`
+- Nov 25 · **API, Database** · Ground V replies in verified actions `ef52122`
+- Nov 25 · **Database** · Add assistant allowance and action guards `e58b3fd`
+- Nov 24 · **Notes** · Record PILOT-07 to PILOT-09 and the in-app check-in decision `974e6ce`
+- Nov 24 · **App, Android** · Android notices, check-ins and V pop-ins (PILOT-07 to PILOT-09) `3f4dde5`
+- Nov 24 · **API, Database** · Notification actions, V check-ins and pending moments (PILOT-07 to PILOT-09) `74e2e74`
+- Nov 24 · **API** · Trim planning docs, drop Groq/Nvidia example slots, commit hook change `23fe7f9`
+- Nov 24 · **Design** · Drop stale Tether-era docs and trim START_HERE `afd5bcd`
+- Nov 24 · **Tooling** · Trim: aggressive TETHER_SPEC pilot prep pass `ae41407`
+- Nov 24 · **API, Tooling** · Make TETHER_SPEC reference only and retire the seal `9eb26aa`
+- Nov 24 · **API, Database** · Chosen and standalone reminders (PILOT-06) `0c731f1`
+- Nov 23 · **App, API** · Server-backed actions, Undo and AI-on signup (PILOT-04, PILOT-05) `507b650`
+- Nov 23 · **API, Database** · V read tools, English time resolution and planner context `c7c757a`
+- Nov 23 · **Notes** · Lean delegation and stale-line cleanup for pilot prompts `cabb411`
+- Nov 23 · **App** · Add day_clear, done, reminder, stamp, undo and v_pop sounds `ec27f73`
+- Nov 23 · **Notes** · Add pilot pass guide and execution prompts `9dfaf3b`
+- Nov 23 · **API, Database** · Bounded tool loop, retry-once failover and pilot AI limits `9b795a7`
+
+## Week of 16 November
+
+- Nov 22 · **App** · Format community change scope test for CI `f48d294`
+- Nov 22 · **Tooling** · Reseal spec for pilot direction, retire Figma captures, move CI to Node 24 `6d0771e`
+- Nov 22 · **API** · Retire stale journal records and planning packs `5a27262`
+- Nov 22 · **App** · Reach Planner Tasks sooner and scope social refreshes `a9bee96`
+- Nov 22 · **App, Workers** · Faster protected images, clearer uploads and moderation hold reasons `dd0ae9d`
+- Nov 22 · **App, Database** · Render Pulse, message and completion Share outcomes at once `f470bcf`
+- Nov 22 · **App, API** · Give deliberate actions the next admission slot `0757e34`
+- Nov 21 · **Notes** · Introduce Asweare and V in the README `3bd3721`
+- Nov 21 · **AWS, Database** · Preserve accountability revocation on restore `1bd1102`
+- Nov 20 · **Tooling** · Provide the media test virtual environment `f43fea3`
+- Nov 20 · **App, Tooling** · Restore Flutter formatting and media prerequisites `f87a5c9`
+- Nov 19 · **App, API** · Complete social contracts and reporting `9d8fb52`
+- Nov 19 · **App** · Restore safe capacity suggestions `e627da5`
+- Nov 19 · **App** · Refresh Discover and clarify Post actions `24f9641`
+- Nov 19 · **App** · Clarify the opening and improve reflow `970b059`
+- Nov 19 · **App, API** · Reconcile lost send receipts `fe5ae3e`
+- Nov 19 · **Database, API** · Deliver Activity digests `85c1576`
+- Nov 19 · **App, API** · Completion moment, trustworthy V and return navigation `f08ea29`
+- Nov 18 · **App, Database** · Fix Assistant request recovery and stale mobile state `81515ca`
+- Nov 18 · **App, Design** · Polish V nook and task flows `64ff801`
+- Nov 17 · **App, Design** · V lives in the Planner, talks, reacts and sleeps `caa0b27`
+- Nov 16 · **App, Design** · "Two together" W across icon, wordmark and opening `b2fcbdf`
+- Nov 16 · **App, Design** · V comes alive in the Planner `17d618c`
+- Nov 16 · **Notes** · Record owner acceptance of Ember.deep for light-theme V marks `a2f8b25`
+- Nov 16 · **Design** · V signal marks replace celebration sparks `e912d1c`
+- Nov 16 · **Tooling** · Adopt V signal marks; reseal `23a209d`
+
+## Week of 9 November
+
+- Nov 15 · **Design** · Legible V studio headings in dark theme `6d46942`
+- Nov 15 · **Design, App** · V character rig, motion and debug studio `61618b7`
+- Nov 15 · **App** · One-glance Planner respec (H1-H9) `e8304ac`
+- Nov 15 · **Tooling** · Record V companion and Planner respec; reseal `1ae4dc1`
+- Nov 15 · **Notes** · Record Android phone preview journal entry `203c1a7`
+- Nov 14 · **API, AWS** · Record identity migration verification `36daa05`
+- Nov 14 · **App, API** · Migrate Tether to Asweare `bc4b2b2`
+- Nov 12 · **Notes** · Close Pass 3 and record AWS staging handoff `1a7a7db`
+- Nov 12 · **App, Design** · Finish confirmed audio and large-text welcome layout `e2b150f`
+- Nov 12 · **Tooling** · Close isolated analytics and production runtime verification `69e3f13`
+- Nov 12 · **Notes** · Record avatar tint and Pass 2 closure `733741e`
+- Nov 12 · **App, Database** · Stored avatar tint from setup and Edit Profile `097d009`
+- Nov 11 · **Notes** · Record admission scheduling, setup photo and tint status `b0c0e2a`
+- Nov 11 · **App** · Long-press inside the bubble's visible edge, never the header `36bfabb`
+- Nov 11 · **App** · Accept Discovery's truthful empty state on a fresh database `35c227d`
+- Nov 11 · **App** · Dart format `8c9972f`
+- Nov 11 · **App** · Optional setup photo, sent for review once the account is ready `a9f75f7`
+- Nov 11 · **App** · One admission lane per session for every private request `02f92ee`
+- Nov 11 · **Notes** · Restore CRLF line endings in the integration ledger `dacc439`
+- Nov 11 · **Notes** · Record Pass 2 continuation evidence and NOT CLOSED verdict `1e5adc8`
+- Nov 11 · **App** · Rebuild kept bubbles so message options work after a refresh `79adb2e`
+- Nov 11 · **App** · Social journey on an isolated API and PostgreSQL `e214a61`
+- Nov 11 · **App, Android** · Start setup from the device timezone instead of UTC `97d2b49`
+- Nov 11 · **App** · Select an isolated API for API journeys; respect admission `ccc2480`
+- Nov 11 · **App** · Keep the conversation visible while refreshing own changes `8739e86`
+- Nov 11 · **Notes** · Record engineering closure Pass 2 evidence `db8704f`
+- Nov 11 · **App, Design** · Apply dart format to files failing the format gate `9df4f91`
+- Nov 11 · **App** · Drive journeys through EntryDoor, Messages and admission `b87d435`
+- Nov 11 · **App** · Load threads opened as pushed routes `6bbd7f3`
+- Nov 11 · **App** · Observe proposal visibility on its items, not its heading `11c9ddc`
+- Nov 11 · **App** · Carry auth coverage onto EntryDoor and retire old pages `2888c0e`
+- Nov 11 · **AWS, Workers** · Record local Pass 1 closure `8ed09fc`
+- Nov 11 · **Database, API** · Enforce approved screening boundaries `eb3847e`
+- Nov 11 · **Database, AWS** · Replay report image erasure through existing journal `c0a6233`
+- Nov 11 · **API, Workers** · Connect hosted processing and protected evidence `0f1a0f3`
+- Nov 11 · **App** · Bound media retries to the original session `b53c9de`
+- Nov 10 · **App, Android** · Device-driven UI polish against the prototype `dd555e5`
+- Nov 10 · **App, Design** · Messages, Notifications, Settings and safety on prototype grammar; close UI migration pass 5 `7d00c0d`
+- Nov 10 · **App** · Planner secondary pages in the prototype frame; close UI migration pass 4 (checkpoint C) `4898ac3`
+- Nov 10 · **App** · Assistant thread and proposals in pencil (UI migration pass 4, checkpoint B) `5539835`
+- Nov 10 · **App** · Planner day and inline T on prototype grammar (UI migration pass 4, checkpoint A) `1f8439f`
+- Nov 10 · **App** · Communities on prototype grammar; close UI migration pass 3 (checkpoint D) `b482cfe`
+- Nov 10 · **App, Design** · Discovery, Profiles and relationships on prototype grammar (UI migration pass 3, checkpoint C) `0fd8f2b`
+- Nov 10 · **App, Design** · Composer on prototype grammar (UI migration pass 3, checkpoint B) `37c11b5`
+- Nov 10 · **App, Design** · Social feed and Post detail on prototype grammar (UI migration pass 3, checkpoint A) `9d70d4d`
+- Nov 10 · **App, Design** · Five-tab shell and prototype entry on real auth `3e5ef93`
+- Nov 10 · **Design, App** · Port approved prototype foundation `510cf1e`
+- Nov 10 · **Website** · Record design brief, brand exploration and publication journal `fc44d9a`
+- Nov 10 · **Android, App** · Stop stale builds, extend invites and device journeys `96c45b9`
+- Nov 10 · **App** · Wire shared transport and real compose entry `45a5d78`
+
+## Week of 2 November
+
+- Nov 4 · **Notes** · Record local acceptance and coverage `0aa7794`
+- Nov 4 · **Website, App** · Prepare Android and web candidates `6819fc7`
+- Nov 4 · **App, Tooling** · Add scrubbed diagnostics and load checks `fd29182`
+- Nov 4 · **Database, Tooling** · Batch reads and avoid admission stalls `b054c43`
+- Nov 3 · **API, Database** · Document recovery and release gates `c70879d`
+- Nov 3 · **AWS, Tooling** · Wire backup schedules and alerts `565bf56`
+- Nov 3 · **AWS, Database** · Add encrypted backup and restore `74a230f`
+- Nov 3 · **Website** · Add restriction review controls `7b239d3`
+- Nov 3 · **API** · Protect account and review operations `1f06c8f`
+- Nov 3 · **Database** · Enforce account and moderation rights `ad8f008`
+- Nov 3 · **App** · Add consent-aware analytics `3d71691`
+- Nov 3 · **API** · Add gated analytics and reports `a633b33`
+- Nov 3 · **Database** · Add storage and privacy barriers `7a6ea8a`
+- Nov 3 · **Notes** · Add the V1 delivery sequence `5944e7b`
+- Nov 2 · **App, Database** · Add private widget, federation, and contacts `ab0522d`
+- Nov 2 · **API, App** · Add recurrence, reviews, cards, and recaps `d75dd42`
+- Nov 2 · **Database, App** · Add challenges and private activity rewards `60ada17`
+- Nov 2 · **App, Database** · Add scoped accountability and explicit trends `408bf96`
+- Nov 2 · **App, Database** · Add durable conversations and realtime controls `70c4706`
+
+## Week of 26 October
+
+- Oct 29 · **App, API** · Add task lifecycle, reminders, and private inspiration `cad35cf`
+- Oct 29 · **App, API** · Add connected sharing, notifications, and private saves `6f8ddee`
+- Oct 28 · **App, Database** · Add trusted accounts and private Moment journey `b859beb`
+- Oct 27 · **App, API** · Add encrypted recovery and reproducible runtime checks `e797397`
+- Oct 26 · **Tooling, Android** · Prepare backend before Flutter launch `bdd4269`
+
+## Week of 19 October
+
+- Oct 25 · **App, Design** · Polish UI and stabilize local startup `6b1dd3d`
+- Oct 24 · **API, App** · Integrate providers and planner `2ee454e`
+- Oct 23 · **API, Database** · Add private planning workflows `0ea10b5`
+- Oct 23 · **App, Website** · Use the supplied vector wordmark on one shared canvas `78e9af0`
+- Oct 22 · **Notes** · Add assistant build roadmap `ea8a0b4`
+- Oct 22 · **Database, Tooling** · Close first-slice build contracts `25ad80e`
+- Oct 21 · **App, Design** · Stage 1 foundations, 59 presentations, honest state grammar `af9f874`
+- Oct 21 · **Design, Tooling** · Establish lean Figma-to-Flutter handoff `0e23828`
+- Oct 21 · **App, API** · Simplify Tether foundations and prepare Stitch workflow `81aebdf`
+- Oct 20 · **Tooling, Database** · Simplify Build Control to module change journal `26070c3`
+- Oct 19 · **App, API** · Respec: realign Tether around human social presence `079439f`
+
+## Week of 12 October
+
+- Oct 15 · **Tooling** · Record verified build-control upgrade publication `1aebfb1`
+- Oct 15 · **Tooling, Database** · Make build control task-oriented and keep execution records compact `f0694fa`
+- Oct 15 · **Notes** · Record migration commit and verified GitHub push `949a64b`
+- Oct 15 · **App, API** · Migrate backend foundations to AWS and unify Tether specification `768cf13`
+- Oct 13 · **Notes** · Record local committed branch comparison `8d79a20`
+- Oct 13 · **Notes** · Record clean working-tree inspection `096fde8`
+
+## Week of 5 October
+
+- Oct 5 · **Tooling** · Establish Tether V1 build control `d52400c`
+- Oct 5 · **App, Android** · Import existing Tether V1 foundation [skip ci] `da27343`
+
