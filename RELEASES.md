@@ -4,7 +4,7 @@ Android builds of Asweare, newest first. The lines under each build are the real
 
 ## 1.0.1 · build 6 · December 25, 2026
 
-The one that's live. Get it from [asweare.app/download](https://www.asweare.app/download) or this repo's [Releases](../../releases).
+The one that's live. Get it from [asweare.app/download](https://www.asweare.app/download).
 
 ```
 asweare-1.0.1-6.apk · 36,759,868 bytes

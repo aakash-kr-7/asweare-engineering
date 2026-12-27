@@ -106,7 +106,7 @@ Seven files, copied as they are from the private repo at 1.0.1. They lean on pri
 
 ## Releases
 
-**Asweare 1.0.1** (build 6) went live on December 25, 2026. You can get it from [asweare.app](https://www.asweare.app/download) or from this repo's [Releases](../../releases).
+**Asweare 1.0.1** (build 6) went live on December 25, 2026. You can get it from [asweare.app](https://www.asweare.app/download).
 
 ```
 asweare-1.0.1-6.apk · 36.8 MB
